@@ -62,7 +62,7 @@
     }
   `;
 
-  const CV_PATH = '/CV_Martha-Meslina-Florencia.pdf';
+  const CV_PATH = '/CV_Martha-Meslina-F.pdf';
 
   export default function Hero() {
     const [isProfileHovered, setIsProfileHovered] = useState(false);
